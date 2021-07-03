@@ -1,4 +1,4 @@
-# emogigg.Categories
+# emojigg.Categories
 
 ### Attributes
 - OriginalStyle
