@@ -1,0 +1,24 @@
+## Categories
+
+### Attributes
+- OriginalStyle
+- TvMovie
+- Meme
+- Anime
+- Celebrity
+- Blobs
+- Thinking
+- Animated
+- NSFW
+- Gaming
+- Letters
+- Other
+- Pepe
+- Logos
+- Cute
+- Utility
+- Animals
+- Recolors
+- Flags
+- Hearts
+- types
