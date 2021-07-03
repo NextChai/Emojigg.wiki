@@ -1,3 +1,7 @@
-Welcome to the Emojigg wiki!
+# Welcome to the Emojigg wiki!
 
-Here we will go over everything you need to know to get your feet on the floor and the ball rolling.
+## Note
+This wrapper is still under heavy development -> anything is due to change. 
+
+## Docs
+I will be converting this lib to an actual readthedocs soon.
